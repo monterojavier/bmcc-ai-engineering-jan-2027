@@ -1,8 +1,6 @@
-# 🤖💻 BMCC AI Engineering — January 2027
+# BMCC AI Engineering — January 2027
 
 Welcome to the **CUNY BMCC AI Engineering** class hub! This repository is our student-facing home for the course calendar, slides, recordings, resources, assignments, and links to live coding demos.
-
-Like the [TTP Winter 2026 AI course hub](https://github.com/fterdal/ttp-winter-2026-ai), this repository is a course resource index—not the application source code.
 
 We will learn two connected approaches:
 
@@ -11,26 +9,25 @@ We will learn two connected approaches:
 
 Throughout the course, we'll build **[CampusConnect](https://github.com/monterojavier/campusconnect)**, a Colleges/Campuses app that grows during live coding. It begins with basic CRUD features and develops gradually.
 
-**Dates:** January 4–25, 2027 · 15 sessions · 57 hours · No class on January 18 (MLK Day).
+**Dates:** January 4–25, 2027 · 15 sessions · No class on January 18 (MLK Day).
 
-> **How this repo grows:** Materials are posted as they become student-ready. Instructor notes, unpublished solutions, and assessment answers are not published here. Links that are not posted yet are not assumed to be available.
+> **How this repo grows:** Materials are posted as the day ends
 
-## 📌 Start here
+## Start here
 
 - **Course application:** [CampusConnect](https://github.com/monterojavier/campusconnect) — the separate live-coded app repository.
 - **Recommended setup:** Git, a GitHub account, Node.js 20+, VS Code or another code editor, and a terminal.
-- **AI tools:** The instructor will demonstrate an approved coding agent when available. The initial CampusConnect app does not need a paid subscription or an API key.
-- **Class communication:** The instructor will announce the designated channel and submission process.
+- **AI tools:** We will use a coding agent. Codex or Claude preferably.
 
 ### Our engineering principles
 
-- **🧑‍💻 Human ownership.** You are responsible for code you deliver, even when an agent proposed it.
-- **🧪 Verification.** Run tests, inspect behavior, and include at least one negative case.
-- **🔐 Safety.** Keep credentials and private information out of prompts and repositories; enforce permissions in code.
-- **🔎 Accuracy.** Use the real repository and application data. Do not invent routes, records, or test outcomes.
-- **📝 Communication.** Explain what changed, what you observed, and what remains uncertain.
+- ** Human ownership.** You are responsible for code you deliver, even when an agent proposed it.
+- ** Verification.** Run tests, inspect behavior, and include at least one negative case.
+- ** Safety.** Keep credentials and private information out of prompts and repositories; enforce permissions in code.
+- ** Accuracy.** Use the real repository and application data. Do not invent routes, records, or test outcomes.
+- ** Communication.** Explain what changed, what you observed, and what remains uncertain.
 
-## 🗓️ Course calendar
+## Course calendar
 
 Lessons are primarily instructor-led with live demonstrations, questions, and optional code-along. The CampusConnect repository will be updated as each day's work is reviewed and verified.
 
@@ -42,7 +39,7 @@ Lessons are primarily instructor-led with live demonstrations, questions, and op
 | **Tue, Jan 5** | Context Engineering | Explore repository context, create `CONTEXT.md` together, and design skills and marketplace features. |
 | **Wed, Jan 6** | Harness Engineering | Create `AGENTS.md` / `CLAUDE.md` live, set agent boundaries, and trace an AI Campus Advisor backend. |
 | **Thu, Jan 7** | Loop Engineering | Work with test feedback, bounded retries, and structured-output validation. |
-| **Fri, Jan 8** | Graph Engineering | Model the Campus Advisor workflow with successful and failure paths. |
+| **Fri, Jan 8** | Graph Engineering | Model the Campus Advisor workflow with success and failure paths. |
 
 [Week 1 slides](./slides/) · [Assignments](./assignments/) · [Demos](./demos/)
 
@@ -75,7 +72,7 @@ Lessons are primarily instructor-led with live demonstrations, questions, and op
 | --- | --- | --- |
 | **Mon, Jan 25** | Capstone — Day 2 & Demo | Finish a working improvement, show actual tests, explain AI assistance, and describe limitations. |
 
-## 📚 Class materials
+## Class materials
 
 - **[Slides](./slides/)** — student-ready decks or links to published presentations.
 - **[Assignments](./assignments/)** — task requirements, submission instructions, and announced deadlines.
@@ -83,7 +80,7 @@ Lessons are primarily instructor-led with live demonstrations, questions, and op
 - **[Recordings](./recordings/)** — class recording links if recording and sharing are approved.
 - **[Resources](./resources/)** — reference documentation, readings, and other approved materials.
 
-## ✅ Submitting and verifying work
+## Submitting and verifying work
 
 Follow each assignment's instructions. Generally, engineering evidence should explain the intended behavior, actual tests run, one negative or unsupported case, where AI helped, what you independently verified, and a known limitation.
 
