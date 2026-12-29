@@ -7,7 +7,7 @@ We will learn two connected approaches:
 1. **AI-assisted software engineering:** collaborate with coding agents to understand existing code, plan changes, review generated work, test behavior, and publish verified commits.
 2. **AI-powered application development:** integrate models into applications safely using relevant source data, backend controls, validated responses, and failure handling.
 
-Throughout the course, we'll build **[CampusConnect](https://github.com/monterojavier/campusconnect)**, a Colleges/Campuses app that grows during live coding. It begins with basic CRUD features and develops gradually.
+Throughout the course, we'll build **[CampusConnect](https://github.com/monterojavier/campus-app)**, a Colleges/Campuses app that grows during live coding. It begins with basic CRUD features and develops gradually.
 
 **Dates:** January 4–25, 2027 · 15 sessions · No class on January 18 (MLK Day).
 
@@ -15,7 +15,7 @@ Throughout the course, we'll build **[CampusConnect](https://github.com/monteroj
 
 ## Start here
 
-- **Course application:** [CampusConnect](https://github.com/monterojavier/campusconnect) — the separate live-coded app repository.
+- **Course application:** [CampusConnect](https://github.com/monterojavier/campus-app) — the separate live-coded app repository.
 - **Recommended setup:** Git, a GitHub account, Node.js 20+, VS Code or another code editor, and a terminal.
 - **AI tools:** We will use a coding agent. Codex or Claude preferably.
 
