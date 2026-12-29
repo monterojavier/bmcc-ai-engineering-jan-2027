@@ -13,6 +13,12 @@ Throughout the course, we'll build **[CampusConnect](https://github.com/monteroj
 
 > **How this repo grows:** Materials are posted as the day ends
 
+## Class recordings
+
+🎥 **[Watch the class recordings on YouTube](https://www.youtube.com/playlist?list=PLJHIaPCaMq9A)**
+
+Recordings will be available through this course playlist as they are published.
+
 ## Start here
 
 - **Course application:** [CampusConnect](https://github.com/monterojavier/campus-app) — the separate live-coded app repository.
@@ -77,5 +83,5 @@ Lessons are primarily instructor-led with live demonstrations, questions, and op
 - **[Slides](./slides/)** — student-ready decks or links to published presentations.
 - **[Assignments](./assignments/)** — task requirements, submission instructions, and announced deadlines.
 - **[Demos](./demos/)** — links to verified CampusConnect commits, pull requests, and lesson checkpoints.
-- **[Recordings](./recordings/)** — class recording links if recording and sharing are approved.
+- **[Recordings](./recordings/)** — [YouTube class playlist](https://www.youtube.com/playlist?list=PLJHIaPCaMq9A).
 - **[Resources](./resources/)** — reference documentation, readings, and other approved materials.
